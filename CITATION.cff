@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "DTC-IS Sea Level Response"
+abstract: >-
+  The sea_level_response module is a sub-component of the Digital Twin
+  Component for Ice Sheets (DTC-IS), an ESA-funded, EO-driven digital twin
+  project. It calculates sea-level changes arising from water mass inputs to
+  the oceans and can be run in isolation from the digital twin.
+authors:
+  - given-names: Carsten Bjerre
+    family-names: Ludwigsen
+    affiliation: Technical University of Denmark
+    email: caanlu@dtu.dk
+  - name: "DTC-IS consortium"
+    email: support@dtc-ice-sheets.org
+    website: "https://dtc-ice-sheets.org/"
+license: MIT
+repository-code: "https://github.com/DTC-Ice-Sheets/sea_level_response"
+url: "https://dtc-ice-sheets.github.io/sea_level_response/"
+keywords:
+  - ice sheets
+  - digital twin
+  - sea level
+  - sea-level fingerprints
+  - earth observation
